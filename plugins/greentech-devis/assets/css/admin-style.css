@@ -1,0 +1,20 @@
+.devis-details-content {
+    background: #f9f9f9;
+    padding: 20px;
+    border-left: 4px solid #4CAF50;
+}
+
+.devis-details-content h3 {
+    margin-top: 0;
+    color: #2c5530;
+}
+
+.statut-select {
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.view-details,
+.delete-devis {
+    margin-right: 5px;
+}
